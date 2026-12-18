@@ -1,0 +1,907 @@
+{
+  "metadata": {
+    "captured_timestamp_utc": "2026-12-17T07:24:50.846790+00:00",
+    "mode": "primary",
+    "decimal_precision": 50
+  },
+  "rayls_mainnet": {
+    "anchor": {
+      "chain": "rayls_mainnet",
+      "rpc_tips": {
+        "https://mainnet-rpc.rayls.com": 16631556
+      },
+      "chain_ids": {
+        "https://mainnet-rpc.rayls.com": 72957
+      },
+      "shared_anchor_block": 16631554,
+      "shared_anchor_hex": "0xfdc702"
+    },
+    "gas_price_wei": "48000000000",
+    "gas_price_gwei_usdr": "48",
+    "transfer_21k_gas_usdr": "0.001008",
+    "rls_staking_contract": {
+      "address": "0x07E17E17e17E17E17E17E17e17E17e17E17E17E2",
+      "rls_balance_raw": "309632783809266044124354384",
+      "rls_balance_human": "309632783.809266044124354384"
+    },
+    "explorer_stats": {
+      "total_blocks": "16631231",
+      "total_transactions": "408431",
+      "total_addresses": "2496",
+      "average_block_time_ms": 1283.0
+    },
+    "tokens": {
+      "NF01": {
+        "address": "0x36f480c489F4cF6AAcF91C7605504a840060e376",
+        "code_bytes": 7395,
+        "runtime_code_sha256": "14f2f23a5e3cd40a32a32b0dada0d25e302f084fdabe9a52fafa3100cc0609d6",
+        "name": "NF01",
+        "symbol": "NF01",
+        "decimals": 6,
+        "total_supply_raw": "10000000000000",
+        "total_supply_human": "10000000",
+        "paused": false,
+        "proxy": {
+          "is_proxy_detected": false,
+          "eip1967_implementation_slot": null,
+          "eip1967_admin_slot": null,
+          "fn_implementation": null,
+          "fn_admin": null,
+          "effective_implementation": null,
+          "effective_admin": null
+        }
+      },
+      "NF01_ComplianceModule": {
+        "address": "0x7aa92401df4c0f52e744bb5c9d96caf5ab07d026",
+        "code_bytes": 170,
+        "runtime_code_sha256": "2fa41fc0087b10057ddb0653bf663d862ba36871543eeb6f605f51c033154c62",
+        "name": null,
+        "symbol": null,
+        "decimals": null,
+        "total_supply_raw": null,
+        "total_supply_human": null,
+        "paused": null,
+        "proxy": {
+          "is_proxy_detected": true,
+          "eip1967_implementation_slot": "0x539381daa5012b8e8cf91b79cd21865020cb7518",
+          "eip1967_admin_slot": null,
+          "fn_implementation": null,
+          "fn_admin": null,
+          "effective_implementation": "0x539381daa5012b8e8cf91b79cd21865020cb7518",
+          "effective_admin": null
+        }
+      },
+      "NF02": {
+        "address": "0x424CdECec00bfe64be85F2d53A3e49Ee28d05F05",
+        "code_bytes": 7395,
+        "runtime_code_sha256": "87d7a8b476e0e41d8e3bb147043444e2aaca84e46dee108156faff42b6531b99",
+        "name": "NF02",
+        "symbol": "NF02",
+        "decimals": 6,
+        "total_supply_raw": "20000000000000",
+        "total_supply_human": "20000000",
+        "paused": false,
+        "proxy": {
+          "is_proxy_detected": false,
+          "eip1967_implementation_slot": null,
+          "eip1967_admin_slot": null,
+          "fn_implementation": null,
+          "fn_admin": null,
+          "effective_implementation": null,
+          "effective_admin": null
+        }
+      },
+      "NF03": {
+        "address": "0x6A05c0A11AAe5366F0A2520695b516ff6372f26c",
+        "code_bytes": 7395,
+        "runtime_code_sha256": "cac7c8cc2d56af1758339dc287d90cf043181c7122870909943e2e492dcf603e",
+        "name": "NF03",
+        "symbol": "NF03",
+        "decimals": 6,
+        "total_supply_raw": "5000000000000",
+        "total_supply_human": "5000000",
+        "paused": false,
+        "proxy": {
+          "is_proxy_detected": false,
+          "eip1967_implementation_slot": null,
+          "eip1967_admin_slot": null,
+          "fn_implementation": null,
+          "fn_admin": null,
+          "effective_implementation": null,
+          "effective_admin": null
+        }
+      },
+      "TKONE01": {
+        "address": "0x8ffF24202C1360324571DF9cA8AFf5137A963492",
+        "code_bytes": 11565,
+        "runtime_code_sha256": "06230f50892746538d8098aa38204b56fbbd05ed79a24a66d3c1ce6dd619c024",
+        "name": "TokenOne TIDC",
+        "symbol": "TKONE01",
+        "decimals": 6,
+        "total_supply_raw": "166312028806",
+        "total_supply_human": "166312.028806",
+        "paused": false,
+        "proxy": {
+          "is_proxy_detected": false,
+          "eip1967_implementation_slot": null,
+          "eip1967_admin_slot": null,
+          "fn_implementation": null,
+          "fn_admin": null,
+          "effective_implementation": null,
+          "effective_admin": null
+        }
+      },
+      "TKONE02": {
+        "address": "0x870c2c4cfAf895f55163385813164E5808AE7029",
+        "code_bytes": 11565,
+        "runtime_code_sha256": "a25500243d27128d9a5e3bd4adf912600a5e4f516f839fd98cc731463a598003",
+        "name": "TokenOne TIDC02",
+        "symbol": "TKONE02",
+        "decimals": 18,
+        "total_supply_raw": "254360097399418732421783",
+        "total_supply_human": "254360.097399418732421783",
+        "paused": false,
+        "proxy": {
+          "is_proxy_detected": false,
+          "eip1967_implementation_slot": null,
+          "eip1967_admin_slot": null,
+          "fn_implementation": null,
+          "fn_admin": null,
+          "effective_implementation": null,
+          "effective_admin": null
+        }
+      },
+      "AMC01": {
+        "address": "0x2BDbD4001EAF67077105b388a5Cf2df26c65f1b7",
+        "code_bytes": 11565,
+        "runtime_code_sha256": "06230f50892746538d8098aa38204b56fbbd05ed79a24a66d3c1ce6dd619c024",
+        "name": "AMC TIDC",
+        "symbol": "AMC01",
+        "decimals": 6,
+        "total_supply_raw": "191442095051",
+        "total_supply_human": "191442.095051",
+        "paused": false,
+        "proxy": {
+          "is_proxy_detected": false,
+          "eip1967_implementation_slot": null,
+          "eip1967_admin_slot": null,
+          "fn_implementation": null,
+          "fn_admin": null,
+          "effective_implementation": null,
+          "effective_admin": null
+        }
+      },
+      "RLSTKONE02": {
+        "address": "0x1811630B90e6966573e809270a5e9316A25DE6fe",
+        "code_bytes": 1449,
+        "runtime_code_sha256": "ee64fd3357cb7eeca4509e66e1dedf6cbe9721dc9aff50c62b4f172ca27e1705",
+        "name": "Rayls Token One 02",
+        "symbol": "RLSTKONE02",
+        "decimals": 18,
+        "total_supply_raw": "255126954039521877394468",
+        "total_supply_human": "255126.954039521877394468",
+        "paused": false,
+        "proxy": {
+          "is_proxy_detected": true,
+          "eip1967_implementation_slot": "0xd04deaba7fd06634764cbffe140011c69063ac77",
+          "eip1967_admin_slot": "0xe9623f7e4c01b196feea43d5728bb6eee537e106",
+          "fn_implementation": null,
+          "fn_admin": null,
+          "effective_implementation": "0xd04deaba7fd06634764cbffe140011c69063ac77",
+          "effective_admin": "0xe9623f7e4c01b196feea43d5728bb6eee537e106"
+        }
+      },
+      "amfiOne": {
+        "address": "0xCc180Cb4031dE7C2Ec3d4c16e36EdE4c6550eda0",
+        "code_bytes": 1449,
+        "runtime_code_sha256": "bf4dc2040764b8c463bfe3083b033a8b720c2c7e5dcb53b971d3149f9abbe140",
+        "name": "AmFi CDI + 5%",
+        "symbol": "amfiOne",
+        "decimals": 18,
+        "total_supply_raw": "11000000000000000000000",
+        "total_supply_human": "11000",
+        "paused": false,
+        "proxy": {
+          "is_proxy_detected": true,
+          "eip1967_implementation_slot": "0xd04deaba7fd06634764cbffe140011c69063ac77",
+          "eip1967_admin_slot": "0x6a668cefe1e7203f734cb7a73e66ea454f67a3df",
+          "fn_implementation": null,
+          "fn_admin": null,
+          "effective_implementation": "0xd04deaba7fd06634764cbffe140011c69063ac77",
+          "effective_admin": "0x6a668cefe1e7203f734cb7a73e66ea454f67a3df"
+        }
+      },
+      "LagoonVaultImpl": {
+        "address": "0xd04DeaBa7fD06634764CbFfe140011C69063aC77",
+        "code_bytes": 23949,
+        "runtime_code_sha256": "c1b5a5827be9d55b9022821a06c9e9137e99042b7ba00ef206fdeac4a9221b17",
+        "name": "",
+        "symbol": "",
+        "decimals": 0,
+        "total_supply_raw": "0",
+        "total_supply_human": "0",
+        "paused": false,
+        "proxy": {
+          "is_proxy_detected": false,
+          "eip1967_implementation_slot": null,
+          "eip1967_admin_slot": null,
+          "fn_implementation": null,
+          "fn_admin": null,
+          "effective_implementation": null,
+          "effective_admin": null
+        }
+      },
+      "BRLT": {
+        "address": "0xe14c117ea3eba1728cc8003590c04eb641f1e268",
+        "code_bytes": 163,
+        "runtime_code_sha256": "a20dae61e4c2fb85cb715759651a4c47f98a0e8268817fd32f1bebcff95a67c0",
+        "name": "BRLT Token",
+        "symbol": "BRLT",
+        "decimals": 6,
+        "total_supply_raw": "21020000",
+        "total_supply_human": "21.02",
+        "paused": false,
+        "proxy": {
+          "is_proxy_detected": true,
+          "eip1967_implementation_slot": "0xccabfeb0bf2879587356dbe41a473b1c35871b6c",
+          "eip1967_admin_slot": null,
+          "fn_implementation": null,
+          "fn_admin": null,
+          "effective_implementation": "0xccabfeb0bf2879587356dbe41a473b1c35871b6c",
+          "effective_admin": null
+        }
+      },
+      "mREAL": {
+        "address": "0x4a10003baAafbfbFb460bb6d4d597f107781e900",
+        "code_bytes": 2110,
+        "runtime_code_sha256": "0ae3c3343156d8725920d952be6751aa5c8531522fbb6291751154cd91420c12",
+        "name": "Mock Real Stable Coin",
+        "symbol": "mREAL",
+        "decimals": 18,
+        "total_supply_raw": "100000000000000000000000000",
+        "total_supply_human": "100000000",
+        "paused": null,
+        "proxy": {
+          "is_proxy_detected": false,
+          "eip1967_implementation_slot": null,
+          "eip1967_admin_slot": null,
+          "fn_implementation": null,
+          "fn_admin": null,
+          "effective_implementation": null,
+          "effective_admin": null
+        }
+      },
+      "BRL1_p": {
+        "address": "0xA069d3798FEAb32994aC5D98A9F011DA6024f334",
+        "code_bytes": 708,
+        "runtime_code_sha256": "65f9db61df14109ff165eb5b6ba869b3cd2194b5d536bfed7ca77524e8aefe59",
+        "name": "Bridged BRL1 (Polygon)",
+        "symbol": "BRL1.p",
+        "decimals": 18,
+        "total_supply_raw": "36818245000000000000",
+        "total_supply_human": "36.818245",
+        "paused": false,
+        "proxy": {
+          "is_proxy_detected": true,
+          "eip1967_implementation_slot": "0xcacba996ca4c2ac37144ba30bfebc5f7cdbd36d7",
+          "eip1967_admin_slot": null,
+          "fn_implementation": null,
+          "fn_admin": null,
+          "effective_implementation": "0xcacba996ca4c2ac37144ba30bfebc5f7cdbd36d7",
+          "effective_admin": null
+        }
+      },
+      "USDC_e": {
+        "address": "0x9001dbe4D68d36ab87923A2a9Dfb0c745fd25001",
+        "code_bytes": 1798,
+        "runtime_code_sha256": "bba62345c507b53a90beb5dadd2d9bb875a38642725d0dae83973ad8927d6271",
+        "name": "Bridged USDC (Stargate)",
+        "symbol": "USDC.e",
+        "decimals": 6,
+        "total_supply_raw": "25060442956",
+        "total_supply_human": "25060.442956",
+        "paused": false,
+        "proxy": {
+          "is_proxy_detected": true,
+          "eip1967_implementation_slot": null,
+          "eip1967_admin_slot": null,
+          "fn_implementation": "0xb1eead6959cb5bb9b20417d6689922523b2b86c3",
+          "fn_admin": "0xf1815bd50389c46847f0bda824ec8da914045d14",
+          "effective_implementation": "0xb1eead6959cb5bb9b20417d6689922523b2b86c3",
+          "effective_admin": "0xf1815bd50389c46847f0bda824ec8da914045d14"
+        }
+      },
+      "USDr": {
+        "address": "0x0000000000000000000000000000000000000400",
+        "code_bytes": 1,
+        "runtime_code_sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "name": "USD Rayls",
+        "symbol": "USDr",
+        "decimals": 18,
+        "total_supply_raw": "23899499929933504401529",
+        "total_supply_human": "23899.499929933504401529",
+        "paused": null,
+        "proxy": {
+          "is_proxy_detected": false,
+          "eip1967_implementation_slot": null,
+          "eip1967_admin_slot": null,
+          "fn_implementation": null,
+          "fn_admin": null,
+          "effective_implementation": null,
+          "effective_admin": null
+        }
+      },
+      "RLS": {
+        "address": "0x07e17E17e17E17e17e17e17E17E17E17E17e17EA",
+        "code_bytes": 122,
+        "runtime_code_sha256": "652b77cecae7c3e3052fb7fefe299de36d004247b0ca58fcf797607083370760",
+        "name": "Rayls",
+        "symbol": "RLS",
+        "decimals": 18,
+        "total_supply_raw": "1436791480041186000000000000",
+        "total_supply_human": "1436791480.041186",
+        "paused": false,
+        "proxy": {
+          "is_proxy_detected": true,
+          "eip1967_implementation_slot": "0x07e17e17e17e17e17e17e17e17e17e17e17e17eb",
+          "eip1967_admin_slot": null,
+          "fn_implementation": null,
+          "fn_admin": null,
+          "effective_implementation": "0x07e17e17e17e17e17e17e17e17e17e17e17e17eb",
+          "effective_admin": null
+        }
+      }
+    },
+    "nf_bytecode_comparison": {
+      "NF01_verified": true,
+      "NF02_verified_on_blockscout": false,
+      "NF03_verified_on_blockscout": false,
+      "NF01_sha256": "14f2f23a5e3cd40a32a32b0dada0d25e302f084fdabe9a52fafa3100cc0609d6",
+      "NF02_sha256": "87d7a8b476e0e41d8e3bb147043444e2aaca84e46dee108156faff42b6531b99",
+      "NF03_sha256": "cac7c8cc2d56af1758339dc287d90cf043181c7122870909943e2e492dcf603e",
+      "NF01_bytes": 7395,
+      "NF02_bytes": 7395,
+      "NF03_bytes": 7395,
+      "NF02_exact_bytecode_match_with_NF01": false,
+      "NF03_exact_bytecode_match_with_NF01": false
+    },
+    "tokenone_mint_reconstruction": {
+      "NF01": {
+        "mint_event_count": 1,
+        "rpc_pruned_historical_logs": true,
+        "reconstructed_mint_sum_raw": "10000000000000",
+        "reconstructed_mint_sum_human": "10000000",
+        "live_total_supply_raw": "10000000000000",
+        "matches_live_supply": true,
+        "events": [
+          {
+            "source": "blockscout_tx_logs_fallback_after_rpc_pruning",
+            "block_number": 12229473,
+            "tx_hash": "0x6299688efdda42f10e7ea7a446b593f27180f4039f3b40860a39a88fe404db27",
+            "recipient": "0x9b170c46e8f8b9e7706abca1045828de45619e10",
+            "amount_raw": "10000000000000",
+            "amount_human": "10000000"
+          }
+        ]
+      },
+      "NF02": {
+        "mint_event_count": 1,
+        "rpc_pruned_historical_logs": true,
+        "reconstructed_mint_sum_raw": "20000000000000",
+        "reconstructed_mint_sum_human": "20000000",
+        "live_total_supply_raw": "20000000000000",
+        "matches_live_supply": true,
+        "events": [
+          {
+            "source": "blockscout_tx_logs_fallback_after_rpc_pruning",
+            "block_number": 13899500,
+            "tx_hash": "0x30c401548bbea62778acfbb59d969663bf58ab2146a34f5189c2326eb0ed2cc3",
+            "recipient": "0x9b170c46e8f8b9e7706abca1045828de45619e10",
+            "amount_raw": "20000000000000",
+            "amount_human": "20000000"
+          }
+        ]
+      },
+      "NF03": {
+        "mint_event_count": 1,
+        "rpc_pruned_historical_logs": true,
+        "reconstructed_mint_sum_raw": "5000000000000",
+        "reconstructed_mint_sum_human": "5000000",
+        "live_total_supply_raw": "5000000000000",
+        "matches_live_supply": true,
+        "events": [
+          {
+            "source": "blockscout_tx_logs_fallback_after_rpc_pruning",
+            "block_number": 13899567,
+            "tx_hash": "0xa27fa8c88dfe609b302afc55aa5c36e5cff242a91f859a1388b27251c8b45684",
+            "recipient": "0x8b6878e92fc08c89fbd7e36388492de839feedfd",
+            "amount_raw": "5000000000000",
+            "amount_human": "5000000"
+          }
+        ]
+      }
+    },
+    "compliance_probes": {
+      "NF01": {
+        "compliance_module": "0x7aa92401df4c0f52e744bb5c9d96caf5ab07d026",
+        "canTransfer_nonKYC_dead_to_beef": false,
+        "canSend_nonKYC_dead": false,
+        "sample_holder": "0x9B170C46e8f8B9E7706abca1045828dE45619e10",
+        "canTransfer_holder_to_holder": true,
+        "canTransfer_holder_to_nonKYC": false,
+        "canSend_holder": true,
+        "availableBalance_holder_raw": "10000000000000"
+      },
+      "TKONE01": {
+        "compliance_module": "0x0000000000000000000000000000000000000000",
+        "canTransfer_nonKYC_dead_to_beef": false,
+        "canSend_nonKYC_dead": true,
+        "sample_holder": "0x8F5211B6007686E47311835aE51C8bb05F5Bb2D9",
+        "canTransfer_holder_to_holder": true,
+        "canTransfer_holder_to_nonKYC": true,
+        "canSend_holder": true,
+        "availableBalance_holder_raw": "65953833637"
+      }
+    },
+    "rwa_vault_v3_reconciliation": {
+      "TKONE01": {
+        "address": "0x8ffF24202C1360324571DF9cA8AFf5137A963492",
+        "underlying_asset": "0xe14c117ea3eba1728cc8003590c04eb641f1e268",
+        "underlying_symbol": "BRLT",
+        "underlying_decimals": 6,
+        "share_decimals": 6,
+        "compliance_module": "0x0000000000000000000000000000000000000000",
+        "idle_assets_raw": "0",
+        "idle_assets_human": "0",
+        "deployed_capital_raw": "171662874454",
+        "deployed_capital_human": "171662.874454",
+        "total_assets_raw": "171662874454",
+        "total_assets_human": "171662.874454",
+        "total_supply_raw": "166312028806",
+        "total_supply_human": "166312.028806",
+        "identity_idle_plus_deployed_equals_total": true,
+        "convert_to_assets_1_share_human": "1.032173",
+        "exact_nav_per_share_decimal": "1.03217353"
+      },
+      "TKONE02": {
+        "address": "0x870c2c4cfAf895f55163385813164E5808AE7029",
+        "underlying_asset": "0xa069d3798feab32994ac5d98a9f011da6024f334",
+        "underlying_symbol": "BRL1.p",
+        "underlying_decimals": 18,
+        "share_decimals": 18,
+        "compliance_module": "0x7aa92401df4c0f52e744bb5c9d96caf5ab07d026",
+        "idle_assets_raw": "5000000000000000000",
+        "idle_assets_human": "5",
+        "deployed_capital_raw": "258180040264469996409504",
+        "deployed_capital_human": "258180.040264469996409504",
+        "total_assets_raw": "258185040264469996409504",
+        "total_assets_human": "258185.040264469996409504",
+        "total_supply_raw": "254360097399418732421783",
+        "total_supply_human": "254360.097399418732421783",
+        "identity_idle_plus_deployed_equals_total": true,
+        "convert_to_assets_1_share_human": "1.015037511402761417",
+        "exact_nav_per_share_decimal": "1.01503751"
+      },
+      "AMC01": {
+        "address": "0x2BDbD4001EAF67077105b388a5Cf2df26c65f1b7",
+        "underlying_asset": "0xe14c117ea3eba1728cc8003590c04eb641f1e268",
+        "underlying_symbol": "BRLT",
+        "underlying_decimals": 6,
+        "share_decimals": 6,
+        "compliance_module": "0x0000000000000000000000000000000000000000",
+        "idle_assets_raw": "0",
+        "idle_assets_human": "0",
+        "deployed_capital_raw": "213578721379",
+        "deployed_capital_human": "213578.721379",
+        "total_assets_raw": "213578721379",
+        "total_assets_human": "213578.721379",
+        "total_supply_raw": "191442095051",
+        "total_supply_human": "191442.095051",
+        "identity_idle_plus_deployed_equals_total": true,
+        "convert_to_assets_1_share_human": "1.11563",
+        "exact_nav_per_share_decimal": "1.11563092"
+      }
+    },
+    "lagoon_vault_forensics": {
+      "RLSTKONE02": {
+        "address": "0x1811630B90e6966573e809270a5e9316A25DE6fe",
+        "proxy": {
+          "is_proxy_detected": true,
+          "eip1967_implementation_slot": "0xd04deaba7fd06634764cbffe140011c69063ac77",
+          "eip1967_admin_slot": "0xe9623f7e4c01b196feea43d5728bb6eee537e106",
+          "fn_implementation": null,
+          "fn_admin": null,
+          "effective_implementation": "0xd04deaba7fd06634764cbffe140011c69063ac77",
+          "effective_admin": "0xe9623f7e4c01b196feea43d5728bb6eee537e106"
+        },
+        "share_total_supply_human": "255126.954039521877394468",
+        "share_decimals": 18,
+        "underlying_asset": "0xa069d3798feab32994ac5d98a9f011da6024f334",
+        "underlying_symbol": "BRL1.p",
+        "underlying_name": "Bridged BRL1 (Polygon)",
+        "underlying_decimals": 18,
+        "total_assets_human": "258013.557335451804696391",
+        "points_to_mock_asset_mREAL": false
+      },
+      "amfiOne": {
+        "address": "0xCc180Cb4031dE7C2Ec3d4c16e36EdE4c6550eda0",
+        "proxy": {
+          "is_proxy_detected": true,
+          "eip1967_implementation_slot": "0xd04deaba7fd06634764cbffe140011c69063ac77",
+          "eip1967_admin_slot": "0x6a668cefe1e7203f734cb7a73e66ea454f67a3df",
+          "fn_implementation": null,
+          "fn_admin": null,
+          "effective_implementation": "0xd04deaba7fd06634764cbffe140011c69063ac77",
+          "effective_admin": "0x6a668cefe1e7203f734cb7a73e66ea454f67a3df"
+        },
+        "share_total_supply_human": "11000",
+        "share_decimals": 18,
+        "underlying_asset": "0x4a10003baaafbfbfb460bb6d4d597f107781e900",
+        "underlying_symbol": "mREAL",
+        "underlying_name": "Mock Real Stable Coin",
+        "underlying_decimals": 18,
+        "total_assets_human": "11000",
+        "points_to_mock_asset_mREAL": true
+      }
+    }
+  },
+  "rls_supply_and_burn_reconciliation": {
+    "tge_initial_max_supply": "10000000000",
+    "ethereum_rls_contract": "0xB5F7b021a78f470d31D762C1DDA05ea549904fbd",
+    "ethereum_total_supply_human": "9919119410.1147195",
+    "permanently_burned_rls_human": "80880589.8852805",
+    "portal_rounded_burn_rls": "80880589.89",
+    "rayls_mainnet_staking_contract": {
+      "address": "0x07E17E17e17E17E17E17E17e17E17e17E17E17E2",
+      "rls_balance_raw": "309632783809266044124354384",
+      "rls_balance_human": "309632783.809266044124354384"
+    }
+  },
+  "peer_evm": {
+    "ethereum": {
+      "anchor": {
+        "chain": "ethereum",
+        "rpc_tips": {
+          "https://ethereum-rpc.publicnode.com": 26648545,
+          "https://rpc.mevblocker.io": 26648545
+        },
+        "chain_ids": {
+          "https://ethereum-rpc.publicnode.com": 1,
+          "https://rpc.mevblocker.io": 1
+        },
+        "shared_anchor_block": 26648543,
+        "shared_anchor_hex": "0x1969fdf"
+      },
+      "contracts": {
+        "ETH_BUIDL": {
+          "label": "BlackRock USD Institutional Digital Liquidity Fund (Securitize)",
+          "dual_rpc_total_supply_match": true,
+          "primary": {
+            "address": "0x7712c34205737192402172409a8f7ccef8aa2aec",
+            "code_bytes": 703,
+            "runtime_code_sha256": "c49d9447a1399cb8b9d63b71f10c5b2887914aa6d28836fd1b4a5585bdce7dcb",
+            "name": "BlackRock USD Institutional Digital Liquidity Fund",
+            "symbol": "BUIDL",
+            "decimals": 6,
+            "total_supply_raw": "160536472027549",
+            "total_supply_human": "160536472.027549",
+            "paused": null,
+            "proxy": {
+              "is_proxy_detected": false,
+              "eip1967_implementation_slot": null,
+              "eip1967_admin_slot": null,
+              "fn_implementation": null,
+              "fn_admin": null,
+              "effective_implementation": null,
+              "effective_admin": null
+            }
+          },
+          "secondary_total_supply_raw": "160536472027549"
+        },
+        "ETH_USDY": {
+          "label": "Ondo U.S. Dollar Yield (USDY)",
+          "dual_rpc_total_supply_match": true,
+          "primary": {
+            "address": "0x96F6eF951840721AdBF46Ac996b59E0235CB985C",
+            "code_bytes": 2079,
+            "runtime_code_sha256": "a4b285e849ddcdb37bfdc39f456a33e8f8718047a16f49f39163c9278c3e3132",
+            "name": "Ondo U.S. Dollar Yield",
+            "symbol": "USDY",
+            "decimals": 18,
+            "total_supply_raw": "1101278946582433700395767740",
+            "total_supply_human": "1101278946.58243370039576774",
+            "paused": false,
+            "proxy": {
+              "is_proxy_detected": true,
+              "eip1967_implementation_slot": "0xea0f7eebdc2ae40edfe33bf03d332f8a7f617528",
+              "eip1967_admin_slot": "0x3ed61633057da0bc58f84b2b9002845e56f94c19",
+              "fn_implementation": null,
+              "fn_admin": null,
+              "effective_implementation": "0xea0f7eebdc2ae40edfe33bf03d332f8a7f617528",
+              "effective_admin": "0x3ed61633057da0bc58f84b2b9002845e56f94c19"
+            }
+          },
+          "secondary_total_supply_raw": "1101278946582433700395767740"
+        },
+        "ETH_OUSG": {
+          "label": "Ondo Short-Term U.S. Government Bond Fund (OUSG)",
+          "dual_rpc_total_supply_match": true,
+          "primary": {
+            "address": "0x1B19C19393e2d034D8Ff31ff34c81252FcBbee92",
+            "code_bytes": 2079,
+            "runtime_code_sha256": "a4b285e849ddcdb37bfdc39f456a33e8f8718047a16f49f39163c9278c3e3132",
+            "name": "Ondo Short-Term U.S. Government Bond Fund",
+            "symbol": "OUSG",
+            "decimals": 18,
+            "total_supply_raw": "1089987799192844641625801",
+            "total_supply_human": "1089987.799192844641625801",
+            "paused": false,
+            "proxy": {
+              "is_proxy_detected": true,
+              "eip1967_implementation_slot": "0x1ceb44b6e515abf009e0ccb6ddafd723886cf3ff",
+              "eip1967_admin_slot": "0xba80aa44cc25e85cc30359150dfb1c7d041cf6d5",
+              "fn_implementation": null,
+              "fn_admin": null,
+              "effective_implementation": "0x1ceb44b6e515abf009e0ccb6ddafd723886cf3ff",
+              "effective_admin": "0xba80aa44cc25e85cc30359150dfb1c7d041cf6d5"
+            }
+          },
+          "secondary_total_supply_raw": "1089987799192844641625801"
+        },
+        "ETH_USYC": {
+          "label": "Circle / Hashnote US Yield Coin (USYC)",
+          "dual_rpc_total_supply_match": true,
+          "primary": {
+            "address": "0x136471a34f6ef19fE571EFFC1CA711fdb8E49f2b",
+            "code_bytes": 833,
+            "runtime_code_sha256": "2ba82d8bab877d1aa0a0115c2dcee9a98347bf7d90125166f3d5a12cfcc2ffec",
+            "name": "US Yield Coin",
+            "symbol": "USYC",
+            "decimals": 6,
+            "total_supply_raw": "15283817593365",
+            "total_supply_human": "15283817.593365",
+            "paused": null,
+            "proxy": {
+              "is_proxy_detected": true,
+              "eip1967_implementation_slot": "0xbf0f2f3aad6b99893d80c550fbacec915545eb92",
+              "eip1967_admin_slot": null,
+              "fn_implementation": null,
+              "fn_admin": null,
+              "effective_implementation": "0xbf0f2f3aad6b99893d80c550fbacec915545eb92",
+              "effective_admin": null
+            }
+          },
+          "secondary_total_supply_raw": "15283817593365"
+        },
+        "ETH_JTRSY": {
+          "label": "Centrifuge Janus Henderson Anemoy Treasury Fund (JTRSY)",
+          "dual_rpc_total_supply_match": true,
+          "primary": {
+            "address": "0x8c213ee79581ff4984583c6a801e5263418c4b86",
+            "code_bytes": 9417,
+            "runtime_code_sha256": "8a1922fd0a610c5408c2fedcf59694120a00c71e2fe0cc411b398a6088aa22c4",
+            "name": "Janus Henderson Treasury Fund",
+            "symbol": "JTRSY",
+            "decimals": 6,
+            "total_supply_raw": "14933151919715",
+            "total_supply_human": "14933151.919715",
+            "paused": null,
+            "proxy": {
+              "is_proxy_detected": false,
+              "eip1967_implementation_slot": null,
+              "eip1967_admin_slot": null,
+              "fn_implementation": null,
+              "fn_admin": null,
+              "effective_implementation": null,
+              "effective_admin": null
+            }
+          },
+          "secondary_total_supply_raw": "14933151919715"
+        },
+        "ETH_RLS": {
+          "label": "Rayls Token Canonical Supply (Ethereum L1)",
+          "dual_rpc_total_supply_match": true,
+          "primary": {
+            "address": "0xB5F7b021a78f470d31D762C1DDA05ea549904fbd",
+            "code_bytes": 15655,
+            "runtime_code_sha256": "cb757ab616a5e2b7fb258422d0db1a2f56a8db834be8605bbd2de6dd939faaeb",
+            "name": "Rayls",
+            "symbol": "RLS",
+            "decimals": 18,
+            "total_supply_raw": "9919119410114719500000000000",
+            "total_supply_human": "9919119410.1147195",
+            "paused": false,
+            "proxy": {
+              "is_proxy_detected": false,
+              "eip1967_implementation_slot": null,
+              "eip1967_admin_slot": null,
+              "fn_implementation": null,
+              "fn_admin": null,
+              "effective_implementation": null,
+              "effective_admin": null
+            }
+          },
+          "secondary_total_supply_raw": "9919119410114719500000000000"
+        }
+      }
+    },
+    "arbitrum": {
+      "anchor": {
+        "chain": "arbitrum",
+        "rpc_tips": {
+          "https://arbitrum-one-rpc.publicnode.com": 534085694,
+          "https://arb1.arbitrum.io/rpc": 534085697
+        },
+        "chain_ids": {
+          "https://arbitrum-one-rpc.publicnode.com": 42161,
+          "https://arb1.arbitrum.io/rpc": 42161
+        },
+        "shared_anchor_block": 534085692,
+        "shared_anchor_hex": "0x1fd5803c"
+      },
+      "contracts": {
+        "ARB_BUIDL": {
+          "label": "BlackRock BUIDL (Arbitrum)",
+          "dual_rpc_total_supply_match": true,
+          "primary": {
+            "address": "0xA6525Ae43eDCd03dC08E775774dCAbd3bb925872",
+            "code_bytes": 170,
+            "runtime_code_sha256": "ec9c737dafc40dfe31c9d46ac0f6cb1f40180d31428a9a4e96453b036170fc2a",
+            "name": "BlackRock USD Institutional Digital Liquidity Fund",
+            "symbol": "BUIDL",
+            "decimals": 6,
+            "total_supply_raw": "12674472180000",
+            "total_supply_human": "12674472.18",
+            "paused": null,
+            "proxy": {
+              "is_proxy_detected": true,
+              "eip1967_implementation_slot": "0xdbf6db49066784a69244d3b33cf44c25ec86c0f7",
+              "eip1967_admin_slot": null,
+              "fn_implementation": null,
+              "fn_admin": null,
+              "effective_implementation": "0xdbf6db49066784a69244d3b33cf44c25ec86c0f7",
+              "effective_admin": null
+            }
+          },
+          "secondary_total_supply_raw": "12674472180000"
+        },
+        "ARB_BENJI": {
+          "label": "Franklin Templeton OnChain U.S. Gov Money Fund (BENJI)",
+          "dual_rpc_total_supply_match": true,
+          "primary": {
+            "address": "0xB9e4765BCE2609bC1949592059B17Ea72fEe6C6A",
+            "code_bytes": 680,
+            "runtime_code_sha256": "3cc5e539eb61133fec38655ae3f55d8e1f944fce2cbc02e151972cf9c9880545",
+            "name": "Franklin OnChain U.S. Government Money Fund",
+            "symbol": "BENJI",
+            "decimals": 18,
+            "total_supply_raw": "20931438276193908469227596",
+            "total_supply_human": "20931438.276193908469227596",
+            "paused": null,
+            "proxy": {
+              "is_proxy_detected": true,
+              "eip1967_implementation_slot": "0x956a399818c7cbabbd0b868a60f61ec9027136cd",
+              "eip1967_admin_slot": null,
+              "fn_implementation": null,
+              "fn_admin": null,
+              "effective_implementation": "0x956a399818c7cbabbd0b868a60f61ec9027136cd",
+              "effective_admin": null
+            }
+          },
+          "secondary_total_supply_raw": "20931438276193908469227596"
+        }
+      }
+    },
+    "avalanche": {
+      "anchor": {
+        "chain": "avalanche",
+        "rpc_tips": {
+          "https://avalanche-c-chain-rpc.publicnode.com": 103342502,
+          "https://api.avax.network/ext/bc/C/rpc": 103342501
+        },
+        "chain_ids": {
+          "https://avalanche-c-chain-rpc.publicnode.com": 43114,
+          "https://api.avax.network/ext/bc/C/rpc": 43114
+        },
+        "shared_anchor_block": 103342499,
+        "shared_anchor_hex": "0x628e1a3"
+      },
+      "contracts": {
+        "AVAX_BUIDL": {
+          "label": "BlackRock BUIDL (Avalanche C-Chain)",
+          "dual_rpc_total_supply_match": true,
+          "primary": {
+            "address": "0x53FC82f14F009009b440a706e31c9021E1196A2F",
+            "code_bytes": 170,
+            "runtime_code_sha256": "ec9c737dafc40dfe31c9d46ac0f6cb1f40180d31428a9a4e96453b036170fc2a",
+            "name": "BlackRock USD Institutional Digital Liquidity Fund",
+            "symbol": "BUIDL",
+            "decimals": 6,
+            "total_supply_raw": "319435166760000",
+            "total_supply_human": "319435166.76",
+            "paused": null,
+            "proxy": {
+              "is_proxy_detected": true,
+              "eip1967_implementation_slot": "0xf93667d01c7675e2667ee392aa69104df79c4ad0",
+              "eip1967_admin_slot": null,
+              "fn_implementation": null,
+              "fn_admin": null,
+              "effective_implementation": "0xf93667d01c7675e2667ee392aa69104df79c4ad0",
+              "effective_admin": null
+            }
+          },
+          "secondary_total_supply_raw": "319435166760000"
+        }
+      }
+    }
+  },
+  "solana": {
+    "SOL_BUIDL": {
+      "label": "BlackRock BUIDL (Solana SPL)",
+      "mint": "GyWgeqpy5GueU2YbkE8xqUeVEokCMMCEeUrfbtMw6phr",
+      "slot": 482520552,
+      "decimals": 6,
+      "amount_raw": "365780181700000",
+      "total_supply_human": "365780181.7",
+      "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+      "mint_authority": "APm3MWbXfMMKAWgsDVnxcAGbLjvRxubPu1A8a5SA2kbJ",
+      "freeze_authority": "APm3MWbXfMMKAWgsDVnxcAGbLjvRxubPu1A8a5SA2kbJ",
+      "is_initialized": true
+    },
+    "SOL_USYC": {
+      "label": "Circle / Hashnote USYC (Solana SPL)",
+      "mint": "7LWanZteUKtvFjv4MHYgKXXdAuCQYFPJysL9pxxdRQGn",
+      "slot": 482520558,
+      "decimals": 6,
+      "amount_raw": "126842589",
+      "total_supply_human": "126.842589",
+      "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+      "mint_authority": "DZ7j2YLDq7847t2HtCWaDQUTpLJ4BinPGsY8w9Aai63y",
+      "freeze_authority": "DZ7j2YLDq7847t2HtCWaDQUTpLJ4BinPGsY8w9Aai63y",
+      "is_initialized": true
+    }
+  },
+  "stellar_benji": {
+    "asset_code": "BENJI",
+    "asset_issuer": "GBHNGLLIE3KWGKCHIKMHJ5HVZHYIK7WTBE4QF5PLAKL4CJGSEU7HZIW5",
+    "balances": {
+      "authorized": "1159694079.5407917",
+      "authorized_to_maintain_liabilities": "0.0000000",
+      "unauthorized": "25.1845626"
+    },
+    "total_balance_human": "1159694104.7253543",
+    "accounts": {
+      "authorized": 1412,
+      "authorized_to_maintain_liabilities": 0,
+      "unauthorized": 1187
+    },
+    "flags": {
+      "auth_required": true,
+      "auth_revocable": true,
+      "auth_immutable": false,
+      "auth_clawback_enabled": true
+    },
+    "paging_token": "BENJI_GBHNGLLIE3KWGKCHIKMHJ5HVZHYIK7WTBE4QF5PLAKL4CJGSEU7HZIW5_credit_alphanum12"
+  },
+  "rayls_testnet_scope": {
+    "chain_id": 7295799,
+    "latest_block": 28916623,
+    "maturity_scope": "TESTNET PILOT ONLY - valueless test tokens; migrating ZK proofs off BN254 (early 2027)",
+    "shared_vault_proxy": "0x9C5Ad5e5Ea5b5910E7fD1E1CC7b70ce0e4bF06c2",
+    "shared_vault_code_bytes": 170,
+    "shared_vault_proxy_slots": {
+      "is_proxy_detected": true,
+      "eip1967_implementation_slot": "0x937471b6acdad0c77d6874d0546d6009e09cd3f0",
+      "eip1967_admin_slot": null,
+      "fn_implementation": null,
+      "fn_admin": null,
+      "effective_implementation": "0x937471b6acdad0c77d6874d0546d6009e09cd3f0",
+      "effective_admin": null
+    },
+    "explorer_stats": {
+      "total_blocks": "28903938",
+      "total_transactions": "180391",
+      "total_addresses": "13076"
+    }
+  }
+}

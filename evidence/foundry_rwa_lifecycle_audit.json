@@ -1,0 +1,531 @@
+{
+  "generated_at_utc": "2026-12-17T06:10:52.805684+00:00",
+  "track": "Track B - Separated Local Foundry RWA Lifecycle Verification",
+  "scope_disclaimers": {
+    "upstream_sovereign_scope": "Executed locally in Foundry EVM against unmodified upstream raylsnetwork/rayls-sovereign-contracts at commit ed8863885c8ed5d5d317d47a34c063907192687a. Does not represent private institutional validator runtime telemetry.",
+    "verified_mainnet_source_scope": "Compiled locally in an isolated Foundry workspace from exact Blockscout-verified source trees for Rayls Mainnet NF01 and TKONE01 using MockAllowlistCompliance and MockBrlStable; does not query live investor balances or multisig signers."
+  },
+  "pinned_upstream_commit": "ed8863885c8ed5d5d317d47a34c063907192687a",
+  "toolchain": {
+    "forge_version": "forge Version: 1.8.6",
+    "solc_version": "Version: 0.8.24+commit.e11b9ed9.Linux.g++"
+  },
+  "custom_error_selectors": {
+    "upstream": {
+      "RaylsAccessManaged__Unauthorized(address)": "0xbb34f40c",
+      "RaylsAccessManaged__ContractPaused()": "0xcc9855ad",
+      "ParticipantStorageReplicaV1__ParticipantNotActive(uint256)": "0x31d464a8",
+      "TokenFreezeManagerV1__TokenFrozenForParticipant(bytes32,uint256)": "0xad22899b",
+      "RaylsApp__PrivacyNodeNotActive(address,uint8)": "0x44c58c43",
+      "RaylsErc1155DvpHandler__SwapValidityOutOfRange(uint64,uint64,uint64)": "0x5cd2b39d"
+    },
+    "tokenone_verified": {
+      "CannotReceive(address)": "0x454b3f67",
+      "CannotTransfer(address,address,uint256,uint256)": "0x0522e404",
+      "InsufficientUnfrozenBalance(address,uint256,uint256,uint256)": "0xc92a080d",
+      "ReportStale(uint64,uint64)": "0x2f8e6b02",
+      "ReportDeviationTooHigh(uint256,uint256,uint16)": "0x69310df0",
+      "InsufficientIdleBalance(uint256,uint256)": "0x04ade537",
+      "ERC4626ExceededMaxWithdraw(address,uint256,uint256)": "0xfe9cceec"
+    }
+  },
+  "upstream_rayls_sovereign_suites": {
+    "InstitutionalRwaLifecycleAudit": {
+      "exit_code": 0,
+      "path": "src/test/unit/security/InstitutionalRwaLifecycleAudit.t.sol",
+      "contracts": {
+        "src/test/unit/security/InstitutionalRwaLifecycleAudit.t.sol:InstitutionalRwaLifecycleAuditTest": {
+          "passed": 4,
+          "failed": 0,
+          "skipped": 0,
+          "tests": {
+            "test_01_RwaDvpEscrowCustodyLockAndUnlockConservation()": {
+              "status": "Success",
+              "gas": 1265159,
+              "reason": null
+            },
+            "test_02_DvpSwapForEnygmaBoundariesAndStatus()": {
+              "status": "Success",
+              "gas": 1183028,
+              "reason": null
+            },
+            "test_03_GuardOffVsOn_SelectiveBankQuarantineAndRwaFreeze()": {
+              "status": "Success",
+              "gas": 2171290,
+              "reason": null
+            },
+            "test_04_DvpTeleportAccessControlAndPauseCircuitBreaker()": {
+              "status": "Success",
+              "gas": 502170,
+              "reason": null
+            }
+          }
+        }
+      }
+    },
+    "RaylsErc1155DvpHandler_AccessControl_Upstream": {
+      "exit_code": 0,
+      "path": "src/test/unit/security/RaylsErc1155DvpHandler_AccessControl.t.sol",
+      "contracts": {
+        "src/test/unit/security/RaylsErc1155DvpHandler_AccessControl.t.sol:RaylsErc1155DvpHandlerAccessControlTest": {
+          "passed": 6,
+          "failed": 0,
+          "skipped": 0,
+          "tests": {
+            "test_cancelSwap_attackerReverts()": {
+              "status": "Success",
+              "gas": 40281,
+              "reason": null
+            },
+            "test_dvpSwapCompleted_attackerReverts()": {
+              "status": "Success",
+              "gas": 68022,
+              "reason": null
+            },
+            "test_notifySenderAndReceiverWithPNCommunicator_attackerReverts()": {
+              "status": "Success",
+              "gas": 66193,
+              "reason": null
+            },
+            "test_notifySenderWithPNCommunicator_attackerReverts()": {
+              "status": "Success",
+              "gas": 64528,
+              "reason": null
+            },
+            "test_unlockFromDvp_attackerReverts()": {
+              "status": "Success",
+              "gas": 64088,
+              "reason": null
+            },
+            "test_unlock_attackerReverts()": {
+              "status": "Success",
+              "gas": 66746,
+              "reason": null
+            }
+          }
+        }
+      }
+    },
+    "EnygmaDvpIntegration_WithdrawBinding_Upstream": {
+      "exit_code": 0,
+      "path": "src/test/unit/enygma/EnygmaDvpIntegration_WithdrawBinding.t.sol",
+      "contracts": {
+        "src/test/unit/enygma/EnygmaDvpIntegration_WithdrawBinding.t.sol:EnygmaDvpIntegrationWithdrawBindingTest": {
+          "passed": 15,
+          "failed": 0,
+          "skipped": 0,
+          "tests": {
+            "testFuzz_SECURITY_withdrawFromDvp_mismatchedPaymentCommitment_reverts(uint256,uint256)": {
+              "status": "Success",
+              "gas": null,
+              "reason": null
+            },
+            "testFuzz_withdrawFromDvp_matchingPaymentCommitment_succeeds(uint256)": {
+              "status": "Success",
+              "gas": null,
+              "reason": null
+            },
+            "test_SECURITY_withdrawFromDvp_changeOutputAsPayment_reverts()": {
+              "status": "Success",
+              "gas": 67655,
+              "reason": null
+            },
+            "test_SECURITY_withdrawFromDvp_emptyProofSignals_reverts()": {
+              "status": "Success",
+              "gas": 61194,
+              "reason": null
+            },
+            "test_SECURITY_withdrawFromDvp_otherPaymentCommitment_reverts()": {
+              "status": "Success",
+              "gas": 67639,
+              "reason": null
+            },
+            "test_SECURITY_withdrawFromDvp_receiptWithoutOutputs_reverts()": {
+              "status": "Success",
+              "gas": 66423,
+              "reason": null
+            },
+            "test_SECURITY_withdrawFromDvp_zeroPaymentCommitment_reverts()": {
+              "status": "Success",
+              "gas": 67311,
+              "reason": null
+            },
+            "test_withdrawFromDvp_matchingPaymentCommitment_succeeds()": {
+              "status": "Success",
+              "gas": 133656,
+              "reason": null
+            },
+            "test_withdrawFromDvp_oldPublicSignalLayout_reverts()": {
+              "status": "Success",
+              "gas": 82593,
+              "reason": null
+            },
+            "test_withdrawFromDvp_onlyPaymentCommitmentSignal_reverts()": {
+              "status": "Success",
+              "gas": 69327,
+              "reason": null
+            },
+            "test_withdrawFromDvp_singleOutputReceipt_succeeds()": {
+              "status": "Success",
+              "gas": 113505,
+              "reason": null
+            },
+            "test_withdrawFromDvp_tokenFrozen_reverts()": {
+              "status": "Success",
+              "gas": 70426,
+              "reason": null
+            },
+            "test_withdrawFromDvp_unconfigured_revertsBeforeVerifier()": {
+              "status": "Success",
+              "gas": 2926101,
+              "reason": null
+            },
+            "test_withdrawFromDvp_verifierNotSet_reverts()": {
+              "status": "Success",
+              "gas": 97673,
+              "reason": null
+            },
+            "test_withdrawFromDvp_verifierRejects_reverts()": {
+              "status": "Success",
+              "gas": 102701,
+              "reason": null
+            }
+          }
+        }
+      }
+    },
+    "TokenFreezeManagerV1_FreezeFlow_Upstream": {
+      "exit_code": 0,
+      "path": "src/test/unit/access-control/TokenFreezeManagerV1_FreezeFlow.t.sol",
+      "contracts": {
+        "src/test/unit/access-control/TokenFreezeManagerV1_FreezeFlow.t.sol:TokenFreezeManagerV1_FreezeFlow_Test": {
+          "passed": 21,
+          "failed": 0,
+          "skipped": 0,
+          "tests": {
+            "test_activateToken_emitsTokenActivated_beforeDeferredHubFreeze()": {
+              "status": "Success",
+              "gas": 808272,
+              "reason": null
+            },
+            "test_freezeOnPrivacyNode_blocks_all_participants_until_unfrozen()": {
+              "status": "Success",
+              "gas": 879955,
+              "reason": null
+            },
+            "test_freezeOnPrivacyNode_reverts_whenTokenCoreNotConfigured()": {
+              "status": "Success",
+              "gas": 2606985,
+              "reason": null
+            },
+            "test_freezeOnPublicChain_restores_previous_status_on_unfreeze()": {
+              "status": "Success",
+              "gas": 831205,
+              "reason": null
+            },
+            "test_functions_revert_whenCallerIsNotTokenRegistry()": {
+              "status": "Success",
+              "gas": 103062,
+              "reason": null
+            },
+            "test_hubFreeze_isolatedToSpecificChainId()": {
+              "status": "Success",
+              "gas": 959661,
+              "reason": null
+            },
+            "test_removeFrozenToken_noop_whenParticipantNotFrozen()": {
+              "status": "Success",
+              "gas": 698208,
+              "reason": null
+            },
+            "test_requestAllFrozenTokensDataFromPrivateHub_uses_token_registry_resource_call()": {
+              "status": "Success",
+              "gas": 129529,
+              "reason": null
+            },
+            "test_setEndpoint_reverts_whenAddressIsZero()": {
+              "status": "Success",
+              "gas": 55109,
+              "reason": null
+            },
+            "test_setRelayAuthorizationRegistry_allowsZeroAddressAndUpdates()": {
+              "status": "Success",
+              "gas": 165888,
+              "reason": null
+            },
+            "test_setTokenCore_reverts_whenAddressIsZero()": {
+              "status": "Success",
+              "gas": 54979,
+              "reason": null
+            },
+            "test_setTokenRegistry_reverts_whenAddressIsZero()": {
+              "status": "Success",
+              "gas": 55154,
+              "reason": null
+            },
+            "test_syncFrozenTokens_bulk_appliesMultipleResources()": {
+              "status": "Success",
+              "gas": 1056096,
+              "reason": null
+            },
+            "test_syncFrozenTokens_emptyArray_unfreezesAllPreviouslyFrozen()": {
+              "status": "Success",
+              "gas": 1047033,
+              "reason": null
+            },
+            "test_syncFrozenTokens_replaces_snapshot_and_unfreezes_removed_local_chain()": {
+              "status": "Success",
+              "gas": 1154358,
+              "reason": null
+            },
+            "test_syncFrozenTokens_reverts_whenEndpointNotConfigured()": {
+              "status": "Success",
+              "gas": 2605012,
+              "reason": null
+            },
+            "test_updateAndRemoveFrozenToken_tracks_participants_and_local_hub_status()": {
+              "status": "Success",
+              "gas": 1512350,
+              "reason": null
+            },
+            "test_updateFrozenToken_beforeActivation_replays_local_hub_freeze_on_activate()": {
+              "status": "Success",
+              "gas": 903615,
+              "reason": null
+            },
+            "test_updateFrozenToken_reverts_whenCallerIsNotTokenRegistry()": {
+              "status": "Success",
+              "gas": 41649,
+              "reason": null
+            },
+            "test_validateTokenForParticipant_allows_unregistered_system_resource_when_not_frozen()": {
+              "status": "Success",
+              "gas": 25358,
+              "reason": null
+            },
+            "test_validateTokenForParticipant_reverts_for_frozen_unregistered_system_resource()": {
+              "status": "Success",
+              "gas": 214850,
+              "reason": null
+            }
+          }
+        }
+      }
+    },
+    "TokenHandlers_StatusGuards_Upstream": {
+      "exit_code": 0,
+      "path": "src/test/unit/security/TokenHandlers_StatusGuards.t.sol",
+      "contracts": {
+        "src/test/unit/security/TokenHandlers_StatusGuards.t.sol:TokenHandlers_StatusGuardsTest": {
+          "passed": 32,
+          "failed": 0,
+          "skipped": 0,
+          "tests": {
+            "test_enygma_crossTransferFrom_revertsWhenPrivacyNodeNotActive()": {
+              "status": "Success",
+              "gas": 5739289,
+              "reason": null
+            },
+            "test_enygma_crossTransfer_revertsWhenPrivacyNodeNotActive()": {
+              "status": "Success",
+              "gas": 5675054,
+              "reason": null
+            },
+            "test_enygma_mintAndTransfer_revertWhenPrivacyNodeNotActive()": {
+              "status": "Success",
+              "gas": 5719688,
+              "reason": null
+            },
+            "test_erc1155Dvp_MintFromSwapDvp_revertsWhenHubNotActive()": {
+              "status": "Success",
+              "gas": 5872781,
+              "reason": null
+            },
+            "test_erc1155Dvp_mint_revertsWhenPrivacyNodeNotActive()": {
+              "status": "Success",
+              "gas": 5863752,
+              "reason": null
+            },
+            "test_erc1155_burn_revertsWhenPrivacyNodeNotActive()": {
+              "status": "Success",
+              "gas": 5137090,
+              "reason": null
+            },
+            "test_erc1155_mintAndApproval_revertWhenPrivacyNodeNotActive()": {
+              "status": "Success",
+              "gas": 5179164,
+              "reason": null
+            },
+            "test_erc1155_safeTransferFrom_revertsWhenPrivacyNodeNotActive()": {
+              "status": "Success",
+              "gas": 5115059,
+              "reason": null
+            },
+            "test_erc1155_teleportToPublicChain_revertsWhenPublicChainNotActive()": {
+              "status": "Success",
+              "gas": 5177804,
+              "reason": null
+            },
+            "test_erc1155_teleport_revertsWhenPrivacyNodeNotActive()": {
+              "status": "Success",
+              "gas": 5129138,
+              "reason": null
+            },
+            "test_erc1155_teleport_succeedsWhenPrivacyNodeActive()": {
+              "status": "Success",
+              "gas": 5073563,
+              "reason": null
+            },
+            "test_erc20_burn_revertsWhenPrivacyNodeNotActive()": {
+              "status": "Success",
+              "gas": 4500200,
+              "reason": null
+            },
+            "test_erc20_mint_revertsWhenPrivacyNodeNotActive()": {
+              "status": "Success",
+              "gas": 4502262,
+              "reason": null
+            },
+            "test_erc20_teleportToPublicChain_revertsWhenPublicChainNotActive()": {
+              "status": "Success",
+              "gas": 4539918,
+              "reason": null
+            },
+            "test_erc20_teleportToPublicChain_revertsWithFrozenWhenPNFrozen()": {
+              "status": "Success",
+              "gas": 4536733,
+              "reason": null
+            },
+            "test_erc20_teleport_revertsWhenPrivacyNodeFrozen()": {
+              "status": "Success",
+              "gas": 4487782,
+              "reason": null
+            },
+            "test_erc20_teleport_revertsWhenPrivacyNodeNotActive()": {
+              "status": "Success",
+              "gas": 4491077,
+              "reason": null
+            },
+            "test_erc20_teleport_succeedsWhenPrivacyNodeActive()": {
+              "status": "Success",
+              "gas": 4437940,
+              "reason": null
+            },
+            "test_erc20_transferAndApprove_revertWhenPrivacyNodeNotActive()": {
+              "status": "Success",
+              "gas": 4521199,
+              "reason": null
+            },
+            "test_erc20_transferFrom_revertsWhenPrivacyNodeNotActive()": {
+              "status": "Success",
+              "gas": 4543565,
+              "reason": null
+            },
+            "test_erc721Dvp_MintFromSwapDvp_revertsWhenHubNotActive()": {
+              "status": "Success",
+              "gas": 5365999,
+              "reason": null
+            },
+            "test_erc721Dvp_mint_revertsWhenPrivacyNodeNotActive()": {
+              "status": "Success",
+              "gas": 5356964,
+              "reason": null
+            },
+            "test_erc721_burn_revertsWhenPrivacyNodeNotActive()": {
+              "status": "Success",
+              "gas": 5128110,
+              "reason": null
+            },
+            "test_erc721_mintAndApproval_revertWhenPrivacyNodeNotActive()": {
+              "status": "Success",
+              "gas": 5170085,
+              "reason": null
+            },
+            "test_erc721_teleportToPublicChain_revertsWhenPublicChainNotActive()": {
+              "status": "Success",
+              "gas": 5168621,
+              "reason": null
+            },
+            "test_erc721_teleport_revertsWhenPrivacyNodeNotActive()": {
+              "status": "Success",
+              "gas": 5119802,
+              "reason": null
+            },
+            "test_erc721_teleport_succeedsWhenPrivacyNodeActive()": {
+              "status": "Success",
+              "gas": 5091026,
+              "reason": null
+            },
+            "test_erc721_transferFrom_revertsWhenPrivacyNodeNotActive()": {
+              "status": "Success",
+              "gas": 5106050,
+              "reason": null
+            },
+            "test_getTokenRegistry_revertsWhenNotConfigured()": {
+              "status": "Success",
+              "gas": 4325574,
+              "reason": null
+            },
+            "test_raylsAppPrivacyNodeStatusConstants_matchTokenStructs()": {
+              "status": "Success",
+              "gas": 253157,
+              "reason": null
+            },
+            "test_setResourceId_revertsWhenCallerIsNotRegistry()": {
+              "status": "Success",
+              "gas": 4352083,
+              "reason": null
+            },
+            "test_setResourceId_storesResourceIdWhenCallerIsRegistry()": {
+              "status": "Success",
+              "gas": 4376403,
+              "reason": null
+            }
+          }
+        }
+      }
+    }
+  },
+  "upstream_custom_audit_trace": "No files changed, compilation skipped\n\nRan 4 tests for src/test/unit/security/InstitutionalRwaLifecycleAudit.t.sol:InstitutionalRwaLifecycleAuditTest\n[PASS] test_01_RwaDvpEscrowCustodyLockAndUnlockConservation() (gas: 1265159)\n[PASS] test_02_DvpSwapForEnygmaBoundariesAndStatus() (gas: 1183028)\n[PASS] test_03_GuardOffVsOn_SelectiveBankQuarantineAndRwaFreeze() (gas: 2171290)\n[PASS] test_04_DvpTeleportAccessControlAndPauseCircuitBreaker() (gas: 502170)\nSuite result: ok. 4 passed; 0 failed; 0 skipped; finished in 71.01ms (33.68ms CPU time)\n\nRan 1 test suite in 174.88ms (71.01ms CPU time): 4 tests passed, 0 failed, 0 skipped (4 total tests)\n",
+  "verified_mainnet_tokenone_suite": {
+    "contract_sources_metadata": {
+      "NF01": {
+        "address": "0x36f480c489F4cF6AAcF91C7605504a840060e376",
+        "contract_name": "CompliantERC20",
+        "compiler_version": "v0.8.24+commit.e11b9ed9",
+        "evm_version": "cancun",
+        "optimization_runs": 200,
+        "main_source_sha256": "d6e2b3f7ab12f1b692986bf6504753380628fcd6b06170beb6ec5668ef0a8c9f"
+      },
+      "TKONE01": {
+        "address": "0x8ffF24202C1360324571DF9cA8AFf5137A963492",
+        "contract_name": "RwaVaultV3",
+        "compiler_version": "v0.8.24+commit.e11b9ed9",
+        "evm_version": "cancun",
+        "optimization_runs": 200,
+        "main_source_sha256": "29dd067170e465e5a8881eb970a68ca4093340ad784ddde5d3e7005826e7b18a"
+      }
+    },
+    "exit_code": 0,
+    "contracts": {
+      "test/TokenOneVerifiedContractAudit.t.sol:TokenOneVerifiedContractAuditTest": {
+        "passed": 2,
+        "failed": 0,
+        "skipped": 0,
+        "tests": {
+          "test_01_CompliantERC20_KycGatePartialFreezeAndForcedTransferRecovery()": {
+            "status": "Success",
+            "gas": 476267,
+            "reason": null
+          },
+          "test_02_RwaVaultV3_CapitalAccountingOracleBoundsAndIdleLiquidityGuard()": {
+            "status": "Success",
+            "gas": 812691,
+            "reason": null
+          }
+        }
+      }
+    },
+    "trace": "No files changed, compilation skipped\n\nRan 2 tests for test/TokenOneVerifiedContractAudit.t.sol:TokenOneVerifiedContractAuditTest\n[PASS] test_01_CompliantERC20_KycGatePartialFreezeAndForcedTransferRecovery() (gas: 476267)\n[PASS] test_02_RwaVaultV3_CapitalAccountingOracleBoundsAndIdleLiquidityGuard() (gas: 812691)\nSuite result: ok. 2 passed; 0 failed; 0 skipped; finished in 11.00ms (6.46ms CPU time)\n\nRan 1 test suite in 21.55ms (11.00ms CPU time): 2 tests passed, 0 failed, 0 skipped (2 total tests)\n"
+  }
+}
